@@ -6,3 +6,4 @@ This wiki will give you information about **Cobalt**!
 If you see something that should be changed, please [open an issue](https://github.com/Venox-Network/cobalt/issues/new/choose)  
 
 - **[[Home]]**
+- **[[Features]]**
