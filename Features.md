@@ -1,16 +1,21 @@
+# Global
+
 - Translate context menu
-- Auto-message deleter
-- Voice channel roles
 - File -> haste converter
 - Custom embed creator
-- Status roles
 - QOTD system
+- `/superban`
+- `/superkick`
+
+# Guild
+
+- Auto-message deleter
+- Voice channel roles
+- Status roles
 - Auto-welcome message reactor
 - Automatic thread creator
 - Dynamic slowmode
 - Reaction/poll system
 - Nickname manager
-- `/superban`
 - Sticky messages
-- `/superkick`
 - One-message channels
