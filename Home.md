@@ -7,3 +7,4 @@ If you see something that should be changed, please [open an issue](https://gith
 
 - **[[Home]]**
 - **[[Features]]**
+- **[[Commands]]**
