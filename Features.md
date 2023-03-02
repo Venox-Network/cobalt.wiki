@@ -8,7 +8,7 @@
 
 # Global
 
-- [Message translate](message-translate)
+- [Message translate](#messsage-translate)
 
 ## Messsage translate
 
