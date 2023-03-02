@@ -8,8 +8,24 @@
 
 # Global
 
+- [QOTD](#qotd)
+- [Custom embed builder](#custom-embed-builder)
+- [Modmail](#modmail)
 - [Message translate](#messsage-translate)
 - [Text file paste uploader](#text-file-paste-uploader)
+- [Super moderation](#super-moderation)
+
+## QOTD
+
+**Type:** Command
+
+## Custom embed builder
+
+**Type:** Command
+
+## Modmail
+
+**Type:** Command
 
 ## Messsage translate
 
@@ -35,25 +51,49 @@ When used, this feature will search the target message for any available **text*
 
 If demand is sufficient, we will possibly have the bot automatically upload text files (checked whenever a message is sent) onto the paste service and send the new URL.
 
-## Custom embed builder
-
-**Type:** Command
-
-## QOTD
-
-**Type:** Command
-
 ## Super moderation
-
-**Type:** Command
-
-## Modmail
 
 **Type:** Command
 
 # Guild
 
+- [Auto-message deleter](#auto-message-deleter)
+- [Voice roles](#voice-roles)
+- [Status roles](
+
+## Automatic thread creator
+
+**Type:** Command
+
+## Nickname manager
+
+**Type:** Command, user app
+
+## Auto-reactions
+
+**Type:** Command, message app
+
+## Dynamic slowmode
+
+**Type:** Command
+
+## Sticky messages
+
+**Type:** Command, message app
+
+## Status roles
+
+**Type:** Command
+
+## One-message channels
+
+**Type:** Command
+
 ## Auto-message deleter
+
+**Type:** Command
+
+## Mute role and voice mute connection
 
 **Type:** Command
 
@@ -61,38 +101,6 @@ If demand is sufficient, we will possibly have the bot automatically upload text
 
 **Type:** Command
 
-## Status roles
-
-**Type:** Command
-
 ## Auto-welcome message reactor
-
-**Type:** Command
-
-## Automatic thread creator
-
-**Type:** Command
-
-## Dynamic slowmode
-
-**Type:** Command
-
-## Auto-reactions
-
-**Type:** Command, message app
-
-## Nickname manager
-
-**Type:** Command, user app
-
-## Sticky messages
-
-**Type:** Command, message app
-
-## One-message channels
-
-**Type:** Command
-
-## Mute role and voice mute connection
 
 **Type:** Command
