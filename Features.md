@@ -58,7 +58,7 @@ If demand is sufficient, we will possibly have the bot automatically upload text
 # Guild
 
 - [Automatic thread creator](#automatic-thread-creator)
-- [Nickname manager](#nickname-manager]
+- [Nickname manager](#nickname-manager)
 - [Auto-reactions](#auto-reactions)
 - [Dynamic slowmode](#dynamic-slowmode)
 - [Sticky messages](#sticky-messages)
