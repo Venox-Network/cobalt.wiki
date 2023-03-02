@@ -37,25 +37,62 @@ If demand is sufficient, we will possibly have the bot automatically upload text
 
 ## Custom embed builder
 
+**Type:** Command
+
 ## QOTD
+
+**Type:** Command
 
 ## Super moderation
 
+**Type:** Command
+
 ## Modmail
+
+**Type:** Command
 
 # Guild
 
-## Auto-message deleted
+## Auto-message deleter
+
+**Type:** Command
 
 ## Voice roles
 
+**Type:** Command
+
 ## Status roles
 
-- Auto-welcome message reactor
-- Automatic thread creator
-- Dynamic slowmode
-- Reaction/poll system
-- Nickname manager
-- Sticky messages
-- One-message channels
-- Mute role and server mute connection
+**Type:** Command
+
+## Auto-welcome message reactor
+
+**Type:** Command
+
+## Automatic thread creator
+
+**Type:** Command
+
+## Dynamic slowmode
+
+**Type:** Command
+
+## Auto-reactions
+
+**Type:** Command, message app
+
+## Nickname manager
+
+**Type:** Command, user app
+
+## Sticky messages
+
+**Type:** Command, message app
+
+## One-message channels
+
+**Type:** Command
+
+## Mute role and voice mute connection
+
+**Type:** Command
