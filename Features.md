@@ -1,5 +1,5 @@
-- [Global](#Global)
-- [Guild](#Guild)
+- [Global](#global)
+- [Guild](#guild)
 
 **Feature types:**
 - `Command`, a feature that can be used via a slash command
@@ -8,7 +8,7 @@
 
 # Global
 
-- [Message translate](#Message-translate)
+- [Message translate](mMessage-translate)
 
 ## Messsage translate
 
