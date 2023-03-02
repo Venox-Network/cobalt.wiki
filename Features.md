@@ -6,6 +6,7 @@
 - QOTD system
 - `/superban`
 - `/superkick`
+- Global modmail
 
 # Guild
 
@@ -19,3 +20,4 @@
 - Nickname manager
 - Sticky messages
 - One-message channels
+- Mute role and server mute connection
