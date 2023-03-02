@@ -57,9 +57,17 @@ If demand is sufficient, we will possibly have the bot automatically upload text
 
 # Guild
 
+- [Automatic thread creator](#automatic-thread-creator)
+- [Nickname manager](#nickname-manager]
+- [Auto-reactions](#auto-reactions)
+- [Dynamic slowmode](#dynamic-slowmode)
+- [Sticky messages](#sticky-messages)
+- [Status roles](#status-roles)
+- [One-messaage channels](#one-message-channels)
 - [Auto-message deleter](#auto-message-deleter)
+- [Mute role and voice mute sync](#mute-role-and-voice-mute-sync)
 - [Voice roles](#voice-roles)
-- [Status roles](
+- [Auto-welcome message reactor](#auto-welcome-message-reactor)
 
 ## Automatic thread creator
 
@@ -93,7 +101,7 @@ If demand is sufficient, we will possibly have the bot automatically upload text
 
 **Type:** Command
 
-## Mute role and voice mute connection
+## Mute role and voice mute sync
 
 **Type:** Command
 
