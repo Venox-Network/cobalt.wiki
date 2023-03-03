@@ -4,12 +4,14 @@ This is the full, mostly uncategorized, list of commands that the bot has to off
 
 ## Apps
 
-- Dynamic reactions
 - Echo
-- Translate
 - Upload paste
+- Dynamic reactions
+- Translate
 
 ## Slash commands
+
+- 
 
 # Guild
 
@@ -17,5 +19,8 @@ This is the full, mostly uncategorized, list of commands that the bot has to off
 
 - Blacklist nickname
 - Sticky message
+- TTS
 
 ## Slash commands
+
+- 
