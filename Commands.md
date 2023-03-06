@@ -79,3 +79,7 @@ This is the full, mostly uncategorized, list of commands that the bot has to off
     - `list`
     - `add role:<role>`
     - `remove role:<role>`
+- `/react`
+  - `set channel:[textchannel] emojis:[string]`
+  - `unset channel:[textchannel]`
+- `/slowmode channel:[textchannel] minimum:[integer (0-21600)] maximum:[integer (0-21600)]
