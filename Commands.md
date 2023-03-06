@@ -9,7 +9,7 @@ This is the full, mostly uncategorized, list of commands that the bot has to off
 
 - Echo
 - Upload paste
-- Dynamic reactions
+- Dynamic react
 - Translate
 
 ## Slash commands
@@ -60,3 +60,7 @@ This is the full, mostly uncategorized, list of commands that the bot has to off
     - `list channel:[guildchannel]`
     - `add role:<role> channel:[guildchannel]`
     - `remove role:<role> channel:[guildchannel]`
+- `/limitedmessages`
+  - `list`
+  - `set limit:<integer> channel:[textchannel/newschannel]`
+  - `disable channel:[textchannel/newschannel]`
