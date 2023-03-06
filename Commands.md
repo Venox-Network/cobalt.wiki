@@ -50,5 +50,5 @@ This is the full, mostly uncategorized, list of commands that the bot has to off
 ## Slash commands
 
 - `/qotd`
-  - `channel channel:<textchannel/newschannel>`
-  - `role role:<role>`
+  - `channel channel:[textchannel/newschannel]`
+  - `role role:[role]`
