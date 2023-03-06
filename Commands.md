@@ -82,4 +82,22 @@ This is the full, mostly uncategorized, list of commands that the bot has to off
 - `/react`
   - `set channel:[textchannel] emojis:[string]`
   - `unset channel:[textchannel]`
-- `/slowmode channel:[textchannel] minimum:[integer (0-21600)] maximum:[integer (0-21600)]
+- `/slowmode channel:[textchannel] minimum:[integer (0-21600)] maximum:[integer (0-21600)]`
+- `/statusrole`
+  - `list role:[role]`
+  - `add role:<role> status:<string> delimiter:[string]`
+  - `remove role:<role> status:<string>`
+- `/sticky message:[string]`
+- `/thread`
+  - `enable channel:[textchannel/newschannel] name:[string]`
+  - `disable channel:[textchannel/newschannel]`
+  - `ignored`
+    - `list channel:[textchannel/newschannel]`
+    - `add channel:[textchannel/newschannel] phrase:[string] role:[role]`
+    - `remove channel:[textchannel/newschannel] phrase:[string] role:[role]
+- `/tts text:<string>`
+- `/voicerole`
+  - `list`
+  - `add channel:<voicechannel/stagechannel> role:<role>`
+  - `remove channel:<voicechannel/stagechannel> role:<role>`
+- `/welcome channel:[textchannel]`
