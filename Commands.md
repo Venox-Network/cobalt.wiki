@@ -14,6 +14,10 @@ This is the full, mostly uncategorized, list of commands that the bot has to off
 
 ## Slash commands
 
+- `/qotd`
+  - `list user:[string] uses:[integer] id:[integer]`
+  - `add questions:<string> delimiter:[string]`
+  - `remove ids:<string>`
 - `/embed json:[string]`
 - `/highlight`
   - `list`
@@ -34,10 +38,6 @@ This is the full, mostly uncategorized, list of commands that the bot has to off
   - `list user:[string] id:[integer]`
   - `add user:<string> reason:<string>`
   - `remove user:[string] id:[integer]`
-- `/qotd`
-  - `list user:[string] uses:[integer] id:[integer]`
-  - `add questions:<string> delimiter:[string]`
-  - `remove ids:<string>`
 
 # Guild
 
