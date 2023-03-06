@@ -64,3 +64,18 @@ This is the full, mostly uncategorized, list of commands that the bot has to off
   - `list`
   - `set limit:<integer> channel:[textchannel/newschannel]`
   - `disable channel:[textchannel/newschannel]`
+- `/muterole`
+  - `set role:[role]`
+  - `get`
+- `/nickname`
+  - `list`
+  - `add nicknames:<string> delimiter:[string]`
+  - `remove nicknames:<string> delimiter:[string]`
+  - `set nickname:[string]`
+  - `max max:<long (0-31)>`
+  - `ban member:<member>`
+  - `unban member:<member>`
+  - `whitelist`
+    - `list`
+    - `add role:<role>`
+    - `remove role:<role>`
