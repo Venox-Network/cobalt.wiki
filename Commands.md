@@ -52,3 +52,11 @@ This is the full, mostly uncategorized, list of commands that the bot has to off
 - `/qotd`
   - `channel channel:[textchannel/newschannel]`
   - `role role:[role]`
+- `/autodelete`
+  - `list`
+  - `enable channel:[guildchannel]`
+  - `disable channel:[guildchannel]`
+  - `bypass`
+    - `list channel:[guildchannel]`
+    - `add role:<role> channel:[guildchannel]`
+    - `remove role:<role> channel:[guildchannel]`
