@@ -83,6 +83,9 @@ This is the full, mostly uncategorized, list of commands that the bot has to off
   - `set channel:[textchannel] emojis:[string]`
   - `unset channel:[textchannel]`
 - `/slowmode channel:[textchannel] minimum:[integer (0-21600)] maximum:[integer (0-21600)]`
+- `/stats`
+  - `list`
+  - `add text:<string> type:<string>`
 - `/statusrole`
   - `list role:[role]`
   - `add role:<role> status:<string> delimiter:[string]`
