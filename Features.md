@@ -12,6 +12,7 @@
 - [Custom embed builder](#custom-embed-builder)
 - [Modmail](#modmail)
 - [Message translate](#messsage-translate)
+- [VC TTS](#vc-tts)
 - [Text file paste uploader](#text-file-paste-uploader)
 - [Super moderation](#super-moderation)
 
@@ -41,6 +42,10 @@ The currently available languages are as follows: English, Spanish, French, Germ
 
 If demand is sufficient, we may look into switching to Google Translate. However, once we run out of free requests (for the month), we can have the bot automatically switch to LibreTranslate, or another translation service. This way, we wouldn't be 100% relying on Google Translate and the message translator will always work.
 
+## VC TTS
+
+**Type:** Command, message app
+
 ## Text file paste uploader
 
 **Type:** Message app
@@ -59,6 +64,7 @@ If demand is sufficient, we will possibly have the bot automatically upload text
 
 - [Automatic thread creator](#automatic-thread-creator)
 - [Nickname manager](#nickname-manager)
+- [Statistic channels](#statistic-channels)
 - [Auto-reactions](#auto-reactions)
 - [Dynamic slowmode](#dynamic-slowmode)
 - [Sticky messages](#sticky-messages)
@@ -76,6 +82,10 @@ If demand is sufficient, we will possibly have the bot automatically upload text
 ## Nickname manager
 
 **Type:** Command, user app
+
+## Statistic channels
+
+**Type:** Command
 
 ## Auto-reactions
 
