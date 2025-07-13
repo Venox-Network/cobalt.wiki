@@ -11,7 +11,6 @@
 - [Custom embed builder](#custom-embed-builder)
 - [Message translate](#messsage-translate)
 - [VC TTS](#vc-tts)
-- [Text file paste uploader](#text-file-paste-uploader)
 
 ## Custom embed builder
 
@@ -34,16 +33,6 @@ If demand is sufficient, we may look into switching to Google Translate. However
 ## VC TTS
 
 **Type:** Command, message app
-
-## Text file paste uploader
-
-**Type:** Message app
-
-When used, this feature will search the target message for any available **text** files for it to convert. If it doesn't find any, an error will be returned. If it finds one, it will upload the text inside the file onto https://paste.venox.network, and then reply to the message (publicly) with the paste's URL.
-
-### Upcoming features
-
-If demand is sufficient, we will possibly have the bot automatically upload text files (checked whenever a message is sent) onto the paste service and send the new URL.
 
 # Guild
 
